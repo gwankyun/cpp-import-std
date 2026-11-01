@@ -5,13 +5,13 @@
     ],
     "buildPresets": [
         {
-            "name": "msvc",
-            "configurePreset": "msvc",
+            "name": "msvc-vs",
+            "configurePreset": "msvc-vs",
             "configuration": "Debug"
         },
         {
-            "name": "msvc-ninja",
-            "configurePreset": "msvc-ninja",
+            "name": "msvc",
+            "configurePreset": "msvc",
             "configuration": "Debug"
         },
         {
@@ -25,13 +25,13 @@
             "configuration": "Debug"
         },
         {
-            "name": "clangcl",
-            "configurePreset": "clangcl",
+            "name": "clangcl-vs",
+            "configurePreset": "clangcl-vs",
             "configuration": "Debug"
         },
         {
-            "name": "clangcl-ninja",
-            "configurePreset": "clangcl-ninja",
+            "name": "clangcl",
+            "configurePreset": "clangcl",
             "configuration": "Debug"
         }
     ]

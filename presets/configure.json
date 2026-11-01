@@ -5,13 +5,13 @@
     ],
     "configurePresets": [
         {
-            "name": "msvc",
+            "name": "msvc-vs",
             "inherits": [
-                "msvc-base"
+                "msvc-vs-base"
             ]
         },
         {
-            "name": "msvc-ninja",
+            "name": "msvc",
             "inherits": [
                 "ninja"
             ],
@@ -30,13 +30,13 @@
             ]
         },
         {
-            "name": "clangcl",
+            "name": "clangcl-vs",
             "inherits": [
                 "clangcl-base"
             ]
         },
         {
-            "name": "clangcl-ninja",
+            "name": "clangcl",
             "inherits": [
                 "clangcl-ninja-base"
             ]

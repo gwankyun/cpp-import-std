@@ -21,3 +21,4 @@ CMakeUserPresets.json
 build/
 .vs/
 graphviz/
+.idea/

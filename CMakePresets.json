@@ -7,19 +7,19 @@
     ],
     "workflowPresets": [
         {
+            "name": "msvc-vs",
+            "steps": [
+                { "type": "configure", "name": "msvc-vs" },
+                { "type": "build", "name": "msvc-vs" },
+                { "type": "test", "name": "msvc-vs" }
+            ]
+        },
+        {
             "name": "msvc",
             "steps": [
                 { "type": "configure", "name": "msvc" },
                 { "type": "build", "name": "msvc" },
                 { "type": "test", "name": "msvc" }
-            ]
-        },
-        {
-            "name": "msvc-ninja",
-            "steps": [
-                { "type": "configure", "name": "msvc-ninja" },
-                { "type": "build", "name": "msvc-ninja" },
-                { "type": "test", "name": "msvc-ninja" }
             ]
         },
         {
@@ -31,19 +31,19 @@
             ]
         },
         {
+            "name": "clangcl-vs",
+            "steps": [
+                { "type": "configure", "name": "clangcl-vs" },
+                { "type": "build", "name": "clangcl-vs" },
+                { "type": "test", "name": "clangcl-vs" }
+            ]
+        },
+        {
             "name": "clangcl",
             "steps": [
                 { "type": "configure", "name": "clangcl" },
                 { "type": "build", "name": "clangcl" },
                 { "type": "test", "name": "clangcl" }
-            ]
-        },
-        {
-            "name": "clangcl-ninja",
-            "steps": [
-                { "type": "configure", "name": "clangcl-ninja" },
-                { "type": "build", "name": "clangcl-ninja" },
-                { "type": "test", "name": "clangcl-ninja" }
             ]
         },
         {

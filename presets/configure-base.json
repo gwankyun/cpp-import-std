@@ -60,7 +60,7 @@
             }
         },
         {
-            "name": "msvc-base",
+            "name": "msvc-vs-base",
             "hidden": true,
             "inherits": [
                 "use-import-std-uuid-off",
@@ -103,7 +103,7 @@
             "inherits": [
                 "use-module-off",
                 "use-import-std-off",
-                "msvc-base"
+                "msvc-vs-base"
             ],
             "description": "Clang CL (Visual Studio, no modules)",
             "toolset": "ClangCL"
