@@ -1,2 +1,26 @@
+default_configuration = "msvc"
+
 [[rules]]
+configuration = "msvc"
+compile_commands = ["build/msvc"]
+
+[[rules]]
+configuration = "clang"
 compile_commands = ["build/clang"]
+
+[[rules]]
+configuration = "gcc"
+compile_commands = ["build/gcc"]
+
+[[rules]]
+configuration = "clangcl"
+compile_commands = ["build/clangcl"]
+
+# Visual Studio 生成器不會生成 compile_commands.json，由 catter 生成。
+[[rules]]
+configuration = "msvc-vs"
+compile_commands = ["build/msvc-vs"]
+
+[[rules]]
+configuration = "clangcl-vs"
+compile_commands = ["build/clangcl-vs"]
